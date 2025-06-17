@@ -1,0 +1,1 @@
+https://your-username.github.io/safari-mind-reader/
